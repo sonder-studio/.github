@@ -6,6 +6,10 @@
 
 <br />
 
+<a href="https://madebysonder.eu/#films"><img src="assets/trailer.jpg" width="100%" alt="Watch the Sonder trailer, 1 minute 10 seconds" /></a>
+
+<br />
+
 <img src="assets/line.svg" width="100%" height="1" alt="" />
 
 <br />
