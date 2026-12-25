@@ -6,7 +6,7 @@
 
 <br />
 
-<a href="https://madebysonder.eu/#films"><img src="assets/trailer.webp" width="100%" alt="Watch the Sonder trailer, 1 minute 10 seconds" /></a>
+<a href="https://madebysonder.eu/#films"><img src="assets/trailer-v2.webp" width="100%" alt="Watch the Sonder trailer, 1 minute 10 seconds" /></a>
 
 <br />
 
